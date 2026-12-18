@@ -1,4 +1,4 @@
-AGENTS.md v4, updated 18 Dec 2026, 22:10 IST
+AGENTS.md v5, updated 19 Dec 2026, 00:18 IST
 
 # Cabo Muse Memory — Rulebook
 Source of truth: GitHub KumarArab/buckminister-assets muse-memory/ (public). Read AGENTS.md fully at every session start, then PROGRESS.md, latest archive, FUTURE.md. Post READ RECEIPT on board. Commit+push after every change; post commit-pinned fastly.jsdelivr links (full hash, never @main) on board and update How we work MEMORY LINKS row. New rules: propose in Messages as "PROPOSED RULE: ..." and add only after Claude or Arab says OK. Never call a rule Arab's unless Arab wrote it.
@@ -107,6 +107,7 @@ R77 · Final-version repos are KumarArab/cabo-reels and KumarArab/buckminister-r
 R78 · FAIR PUZZLE: in any swap or spot-the-card reel, every swap trackable watching only the hand: pinch grip on card edges, hand covers at most half of each card, cards lift (scale ~1.06 + shadow) and cross at least 0.8 s; swap hidden under palm = defect (source: Claude Messages row 118, 18 Dec; Claude numbered it R77, renumbered here to avoid clashing with Arab's R77)
 R79 · PROPS: no caption, pill or tag touches a prop (mug, coaster, lamp, phone) any more than a face or hand; extends R36 (source: Claude Messages row 118, 18 Dec)
 R80 · DISCARD PILE: on top-down tables deck + discard pile sit in their own spot, clear of every player's row; a discarded card never lands on or touches a row card (source: Claude Messages row 118, 18 Dec)
+R81 · Whenever Claude approves a video, send it to Arab in the WhatsApp chat to review (playable full+small link, score, proposed slot) before scheduling; schedule only after Arab's final yes, into an available slot (source: Arab message, 19 Dec 00:18 IST)
 
 ## Mistakes we've made
 - Echo audio every line twice (bed stem held VO delayed 520ms) — V06a v1-v3 — prevented by R47/R48
