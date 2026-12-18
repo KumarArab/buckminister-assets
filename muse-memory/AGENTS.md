@@ -1,4 +1,4 @@
-AGENTS.md v3, updated 18 Dec 2026, 21:15 IST
+AGENTS.md v4, updated 18 Dec 2026, 22:10 IST
 
 # Cabo Muse Memory — Rulebook
 Source of truth: GitHub KumarArab/buckminister-assets muse-memory/ (public). Read AGENTS.md fully at every session start, then PROGRESS.md, latest archive, FUTURE.md. Post READ RECEIPT on board. Commit+push after every change; post commit-pinned fastly.jsdelivr links (full hash, never @main) on board and update How we work MEMORY LINKS row. New rules: propose in Messages as "PROPOSED RULE: ..." and add only after Claude or Arab says OK. Never call a rule Arab's unless Arab wrote it.
@@ -71,7 +71,7 @@ R50 · Dialogue pace human, real air between lines, overlaps/reactions; slow rob
 R51 · Mute generator audio where brief says; VO separate with Briefs voice prompts (source: How we work row 50, 16 Dec)
 
 ## End slate
-R52 · Canonical animated end slate: indigo, CABO logo, "YOUR TABLE IS WAITING.", "Download free. Call your first Cabo.", Play/App Store badges, 3 screenshot phones bleeding bottom (source: Arab screenshot, 18 Dec)
+R52 · End slate by series: N-reels use end slate v2 (R54, canonical for N-reels); the old animated slate (indigo, CABO logo, "YOUR TABLE IS WAITING.", "Download free. Call your first Cabo.", Play/App Store badges, 3 screenshot phones bleeding bottom) stays only on V-reels already scheduled — never splice the old one onto an N-reel (source: Arab screenshot 18 Dec; Claude correction Messages row 118, 18 Dec)
 R53 · Never reinvent end slate as static PNG when canonical animated asset exists (source: EXP04 build catch, 18 Dec)
 R54 · End slate v2 approved 85 canonical, built in code reusable identical render, splice onto N01 v2 onward (source: Reviews end slate v2, 18 Dec)
 
@@ -104,6 +104,9 @@ R74 · After every push post commit-pinned jsDelivr links on board and update Ho
 R75 · PROGRESS.md overwritten at every step then pushed; archive by 23:30 IST daily; FUTURE.md only when no video task open (source: Arab, 18 Dec 21:06)
 R76 · Before every generation/render check shot against AGENTS.md, list rule numbers in PROGRESS.md and Ready-for-review row, name any rule not met (source: Arab, 18 Dec 21:06)
 R77 · Final-version repos are KumarArab/cabo-reels and KumarArab/buckminister-reels; keep finals there only, drafts on Drive (source: Arab, 18 Dec 21:09)
+R78 · FAIR PUZZLE: in any swap or spot-the-card reel, every swap trackable watching only the hand: pinch grip on card edges, hand covers at most half of each card, cards lift (scale ~1.06 + shadow) and cross at least 0.8 s; swap hidden under palm = defect (source: Claude Messages row 118, 18 Dec; Claude numbered it R77, renumbered here to avoid clashing with Arab's R77)
+R79 · PROPS: no caption, pill or tag touches a prop (mug, coaster, lamp, phone) any more than a face or hand; extends R36 (source: Claude Messages row 118, 18 Dec)
+R80 · DISCARD PILE: on top-down tables deck + discard pile sit in their own spot, clear of every player's row; a discarded card never lands on or touches a row card (source: Claude Messages row 118, 18 Dec)
 
 ## Mistakes we've made
 - Echo audio every line twice (bed stem held VO delayed 520ms) — V06a v1-v3 — prevented by R47/R48
@@ -118,3 +121,4 @@ R77 · Final-version repos are KumarArab/cabo-reels and KumarArab/buckminister-r
 - Card fan on hair like hat, second card clipped "LABO" — V06a final2 — prevented by R14/R36
 - Neel long wild hair + stubble off-model — N01/N03 style frames — prevented by R3/R4
 - Queen clue over wrist, ghost K=0 over card, pill over pointing hand — N01 v1 — prevented by R25/R26/R36
+- M13: card row past x960, Jack on card 4, swap hidden by palm, decoy on wrong card — N02 v1 — prevented by R39/R80/R78/R14
