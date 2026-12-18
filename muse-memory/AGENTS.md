@@ -1,4 +1,4 @@
-AGENTS.md v2, updated 18 Dec 2026, 21:10 IST
+AGENTS.md v3, updated 18 Dec 2026, 21:15 IST
 
 # Cabo Muse Memory — Rulebook
 Source of truth: GitHub KumarArab/buckminister-assets muse-memory/ (public). Read AGENTS.md fully at every session start, then PROGRESS.md, latest archive, FUTURE.md. Post READ RECEIPT on board. Commit+push after every change; post commit-pinned fastly.jsdelivr links (full hash, never @main) on board and update How we work MEMORY LINKS row. New rules: propose in Messages as "PROPOSED RULE: ..." and add only after Claude or Arab says OK. Never call a rule Arab's unless Arab wrote it.
@@ -86,7 +86,7 @@ R60 · Production first over experiments; one experiment at a time (source: How 
 ## Buffer and scheduling
 R61 · Nothing posts without Approved on (+ Arab gate R58); schedule at Schedule slot, verify exactly one per slot in Buffer and live profile (source: How we work row 18, 16 Dec)
 R62 · Deleted defective variations never rescheduled; new videos go into available slots (source: Arab, 18 Dec)
-R63 · Refresh expiring Buffer media before slot; approved+scheduled finals go to repo reels/[id]/[id]_final.mp4 with commit-pinned jsDelivr link for Buffer (source: Arab, 18 Dec 21:06)
+R63 · Refresh expiring Buffer media before slot; approved+scheduled finals go to KumarArab/cabo-reels (Cabo) or KumarArab/buckminister-reels (Buckminister) at reels/[id]/[id]_final.mp4 with commit-pinned jsDelivr link for Buffer (source: Arab, 18 Dec 21:06)
 R64 · After posting fill Posted at + Instagram link + pinned comment; 48h metrics never guessed, n/a if unavailable (source: How we work rows 19-20, 16 Dec)
 R65 · Board checks every 5 minutes during active builds (source: Arab, 18 Dec)
 
@@ -103,6 +103,7 @@ R73 · Only approved+scheduled video enters repo reels/[video id]/[video id]_fin
 R74 · After every push post commit-pinned jsDelivr links on board and update How we work MEMORY LINKS row, one cell per file (source: Arab, 18 Dec 21:06)
 R75 · PROGRESS.md overwritten at every step then pushed; archive by 23:30 IST daily; FUTURE.md only when no video task open (source: Arab, 18 Dec 21:06)
 R76 · Before every generation/render check shot against AGENTS.md, list rule numbers in PROGRESS.md and Ready-for-review row, name any rule not met (source: Arab, 18 Dec 21:06)
+R77 · Final-version repos are KumarArab/cabo-reels and KumarArab/buckminister-reels; keep finals there only, drafts on Drive (source: Arab, 18 Dec 21:09)
 
 ## Mistakes we've made
 - Echo audio every line twice (bed stem held VO delayed 520ms) — V06a v1-v3 — prevented by R47/R48
