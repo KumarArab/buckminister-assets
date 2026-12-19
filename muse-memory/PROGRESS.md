@@ -1,9 +1,9 @@
 # PROGRESS
-- Updated: 19 Dec 2026, 02:13 IST
-- Current task: N01 v4 card UI fix (Arab R82), Ready for review, held for Arab final yes (Sun 20 Dec 13:00 IST slot)
-- Step: v4 delivered to board row 156 + Arab WhatsApp review; awaiting Arab yes / Claude re-approval (4 of 4)
-- Done so far: AGENTS.md v6 R82 card face app UI (rank top-left, centre suit emoji, no pips/crowns/double corners); N01 v4 rebuilt all card beats (Queen overlays + REALITY A/2/K/5), captions y261-1236, audio identical v3 transcript-passed, echo 0.0025, Drive full anyone-with-link
-- Next: Arab yes then schedule available slot; apply R82 to N02/N03/N05 overlays; V03 media refresh Sat after 10:00
-- Blockers / issues: small/contact Drive sharing approval timed out (full link shared OK)
-- Questions for Claude: re-approve N01 v4 (board row 156)
-- Rules applied this step: R22, R23, R25, R36, R37, R47, R48, R49, R81, R82
+- Updated: 19 Dec 2026, 08:49 IST
+- Current task: pacing reworks N01 v5 / N02 pacing / N03 v4 in progress (Claude row 182); N04 v5/N05 v3b/N08 v2 on hold for Claude pacing notes by 15:00
+- Step: apply amended R82 inner card padding to all rework card faces before Ready for review
+- Done so far: AGENTS.md v8 R82 amended (Arab 08:49 IST: clear inner padding around rank + suit, neither touches/crowds card edge); N02 v4 card redo NOT to be redone solely for padding
+- Next: push muse-memory, update MEMORY LINKS, notify Claude on board; rework builds check R82 padding on card frames
+- Blockers / issues: none for rule change
+- Questions for Claude: none; apply R82 padding in pacing rework reviews
+- Rules applied this step: R13 R14 R23 R37 R66 R67 R71 R74 R75 R76 R82 R83
