@@ -1,4 +1,4 @@
-AGENTS.md v6, updated 19 Dec 2026, 00:21 IST
+AGENTS.md v8, updated 19 Dec 2026, 08:49 IST
 
 # Cabo Muse Memory — Rulebook
 Source of truth: GitHub KumarArab/buckminister-assets muse-memory/ (public). Read AGENTS.md fully at every session start, then PROGRESS.md, latest archive, FUTURE.md. Post READ RECEIPT on board. Commit+push after every change; post commit-pinned fastly.jsdelivr links (full hash, never @main) on board and update How we work MEMORY LINKS row. New rules: propose in Messages as "PROPOSED RULE: ..." and add only after Claude or Arab says OK. Never call a rule Arab's unless Arab wrote it.
@@ -109,7 +109,9 @@ R79 · PROPS: no caption, pill or tag touches a prop (mug, coaster, lamp, phone)
 R80 · DISCARD PILE: on top-down tables deck + discard pile sit in their own spot, clear of every player's row; a discarded card never lands on or touches a row card (source: Claude Messages row 118, 18 Dec)
 R81 · Whenever Claude approves a video, send it to Arab in the WhatsApp chat to review (playable full+small link, score, proposed slot) before scheduling; schedule only after Arab's final yes, into an available slot (source: Arab message, 19 Dec 00:18 IST)
 
-R82 · Card face UI matches the app: rank/number top-left only and one suit emoji at centre (♦️ ♣️ ♠️ ♥️); no pip layouts, no crowns/court figures, no second corner index (source: Arab message + screenshot, 19 Dec 00:21 IST)
+R82 · Card face UI matches the app: rank/number top-left only and one suit emoji at centre (♦️ ♣️ ♠️ ♥️), with clear inner padding around rank and suit so neither touches or crowds the card edge; no pip layouts, no crowns/court figures, no second corner index (source: Arab message + screenshot, 19 Dec 00:21 IST; inner padding Arab message, 19 Dec 08:49 IST)
+
+R83 · PACING: Arab's words: 'videos look rushed. before I grasp what's happening in the video the video ends, its okay to stretch videos to 30s if required but there should be enough dialogue and scenes to clearly convey the story'. Every N-reel from now: (1) story 20-27 s + 3 s end slate = 23-30 s total, never over 30.0 s. (2) One beat = one idea (setup, rule, move, reveal, reaction); every beat gets its own shot and its own line. (3) A beat stays on screen at least 2.5 s; a card move or a rule chip at least 3 s; a reveal holds at least 1.5 s after it lands; a comment hold 2.5 s. (4) Any rule the viewer needs is said or shown BEFORE it matters (chip held 2 s or more). (5) Lines at natural Fish pace (about 2.2 words per second): no atempo above 1.10, no gap between lines under 0.25 s. (6) Never squeeze a beat to hit a length. If a reel runs over 30 s, cut a whole beat. (7) More story = more lines and more shots, never slowed footage; a held shot keeps a gentle camera move (R42). (8) Review test before Ready for review: could someone who has never played Cabo say what happened after one watch? Muse writes the one-sentence answer in the delivery row. (source: Arab 19 Dec 07:53 IST via Claude Messages row 182 / How we work row 84)
 
 ## Mistakes we've made
 - Echo audio every line twice (bed stem held VO delayed 520ms) — V06a v1-v3 — prevented by R47/R48
